@@ -12,7 +12,6 @@
 <a href="https://ledixplugins.com.br/firmware/aura-keys/en/"><img src="img/keys.png" width="49%" alt="AURA Keys, firmware for the SMK-37 Pro"></a>
 <a href="https://ledixplugins.com.br/aurasynth/"><img src="img/synth.png" width="49%" alt="AURA Synth, synth for Windows, Mac and web"></a>
 <a href="https://ledixplugins.com.br/aurapad/"><img src="img/pad.png" width="49%" alt="AURA Pad, endless pads for live worship"></a>
-<a href="https://ledixplugins.com.br/auratone/"><img src="img/tone.png" width="49%" alt="AURA Tone, hears the key of the song"></a>
 </p>
 
 <p align="center">
